@@ -26,7 +26,6 @@ All of these are **100% free, ad-free, and non-profit**.
 | **Clinical Nursing Pain-Management Guide** | Free reference app for neurosurgery and home-hospice nurses | [Open site](https://bronfmanmarina15620-crypto.github.io/keh-marina/) | [keh-marina](https://github.com/bronfmanmarina15620-crypto/keh-marina) |
 | **Clinical Pain-Assessment Practice** | Free nursing training app aligned with Israel Ministry of Health circulars 155/2019 and 9/2022 | [Open site](https://bronfmanmarina15620-crypto.github.io/omden-keev-marina/) | [omden-keev-marina](https://github.com/bronfmanmarina15620-crypto/omden-keev-marina) |
 | **JCI Hospital Accreditation Prep** | Free nursing study and exam app | [Open site](https://bronfmanmarina15620-crypto.github.io/jci-marina/) | [jci-marina](https://github.com/bronfmanmarina15620-crypto/jci-marina) |
-| **Free Kids' Learning Hub** | Interactive Hebrew learning apps for math, geometry, English, and Arabic | [Open site](https://bronfmanmarina15620-crypto.github.io/limudim-emilia/) | [limudim-emilia](https://github.com/bronfmanmarina15620-crypto/limudim-emilia) |
 
 ## What I'm Building Next
 
